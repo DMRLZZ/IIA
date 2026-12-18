@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.aux
+*.log
+*.out
+*.pdf
+*.zip
+*.mp4
+context.md
+.env*
+.pytest_cache/
+resultados-nuevos/
+*.pyc
