@@ -1,0 +1,10 @@
+suite: sweep_gamma
+description: Barrido del factor de descuento gamma (5 valores, 2 semillas, 3000 episodios).
+methods: [qlearning, expected_sarsa]
+seeds: [0, 1]
+grid:
+  gamma: [0.9, 0.95, 0.99, 0.995, 0.999]
+overrides:
+  episodes: 3000
+  alpha: 0.1
+  shaping_coef: 0.0

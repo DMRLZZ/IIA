@@ -1,0 +1,10 @@
+suite: main
+description: Comparacion principal Q-learning vs Expected SARSA vs baseline aleatorio (5 semillas).
+methods: [qlearning, expected_sarsa, random]
+seeds: [0, 1, 2, 3, 4]
+save_q_for: qlearning:0    # guarda V(s) y politica de esta ejecucion para la Figura 4
+overrides:
+  episodes: 5000
+  alpha: 0.1
+  gamma: 0.99
+  shaping_coef: 0.0

@@ -1,0 +1,12 @@
+# Configuracion base compartida por todos los experimentos.
+env: MountainCar-v0
+episodes: 5000
+eval_episodes: 30
+n_pos: 20            # celdas de la rejilla en posicion
+n_vel: 20            # celdas de la rejilla en velocidad
+epsilon_start: 1.0
+epsilon_end: 0.05
+decay_fraction: 0.7  # epsilon decae de forma lineal durante el 70% de los episodios
+alpha: 0.1
+gamma: 0.99
+shaping_coef: 0.0    # 0 = sin reward shaping (MDP original)

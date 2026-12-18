@@ -1,0 +1,10 @@
+suite: sweep_alpha
+description: Barrido de la tasa de aprendizaje alpha (5 valores, 3 semillas).
+methods: [qlearning, expected_sarsa]
+seeds: [0, 1, 2]
+grid:
+  alpha: [0.02, 0.05, 0.1, 0.2, 0.5]
+overrides:
+  episodes: 4000
+  gamma: 0.99
+  shaping_coef: 0.0
