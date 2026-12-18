@@ -1,0 +1,4 @@
+suite,method,n_seeds,eval_mean,eval_std,success_mean,success_std,episodes_to_threshold,train_seconds
+main,qlearning,5,-174.6,10.1,0.79,0.13,None,23.5
+main,expected_sarsa,5,-170.2,18.4,0.7,0.37,3924,24.3
+main,random,1,-200.0,0.0,0.0,0.0,None,15.0
